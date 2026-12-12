@@ -10,7 +10,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/akazelll.my.id-0B6E4F?style=flat-square&logo=safari&logoColor=FAFAF7)](https://www.adamxraga.cv)
+[![Portfolio](https://img.shields.io/badge/adamxraga.cv-0B6E4F?style=flat-square&logo=safari&logoColor=FAFAF7)](https://www.adamxraga.cv)
 [![Instagram](https://img.shields.io/badge/Instagram-0B6E4F?style=flat-square&logo=instagram&logoColor=FAFAF7)](https://instagram.com/adamxraga)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0B6E4F?style=flat-square&logo=linkedin&logoColor=FAFAF7)](https://linkedin.com/in/adamxraga)
 [![Profile Views](https://komarev.com/ghpvc/?username=Akazelll&color=0B6E4F&style=flat-square&label=visitors)](https://github.com/Akazelll)
