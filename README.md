@@ -12,7 +12,9 @@
 
 <div align="center">
 
-**[adamxraga.cv](https://adamxraga.cv)** &nbsp;·&nbsp; [Instagram](https://instagram.com/adamxraga) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/adamxraga) &nbsp;·&nbsp; [![Profile Views](https://komarev.com/ghpvc/?username=Akazelll&color=0E7490&style=flat&label=visitors)](https://github.com/Akazelll)
+<a href="https://adamxraga.cv"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/link-portfolio-light.svg" /><img alt="Portfolio adamxraga.cv" src="./assets/link-portfolio-dark.svg" height="34" /></picture></a>&nbsp;
+<a href="https://instagram.com/adamxraga"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-instagram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/link-instagram-light.svg" /><img alt="Instagram @adamxraga" src="./assets/link-instagram-dark.svg" height="34" /></picture></a>&nbsp;
+<a href="https://linkedin.com/in/adamxraga"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg" /><img alt="LinkedIn Adam Raga" src="./assets/link-linkedin-dark.svg" height="34" /></picture></a>
 
 </div>
 
@@ -125,6 +127,10 @@ Explore all 6 case studies on [adamxraga.cv/projects](https://adamxraga.cv/proje
 <div align="center">
 
 *"Great software is built from thoughtful decisions, and I enjoy optimizing every small detail."*
+
+<br/>
+
+[![Profile Views](https://komarev.com/ghpvc/?username=Akazelll&color=141920&style=flat&label=visitors)](https://github.com/Akazelll)
 
 <br/>
 
