@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="184" viewBox="0 0 760 184" role="img" aria-label="Adam Raga | Full-Stack Developer and CS Student">
+  <rect x="0.5" y="0.5" width="759" height="183" rx="14" fill="#F2F2F0" stroke="#D6D6D1" stroke-width="1"/>
+
+  <!-- Top bar: 4-point brand mark + signature and engineering cadence -->
+  <path d="M36 27 L38.2 32.8 L44 35 L38.2 37.2 L36 43 L33.8 37.2 L28 35 L33.8 32.8 Z" fill="#0E7490"/>
+  <text x="52" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.3" fill="#101418">Raga<tspan fill="#0E7490">.</tspan></text>
+  <text x="724" y="39" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="2.2" fill="#565E6B">BUILD · SHIP · ITERATE</text>
+
+  <!-- Structural hairline + single deliberate accent rule -->
+  <line x1="32" y1="58" x2="728" y2="58" stroke="#D6D6D1" stroke-width="1"/>
+  <rect x="32" y="57" width="44" height="2" rx="1" fill="#0E7490"/>
+
+  <!-- Primary identity block -->
+  <text x="32" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-1" fill="#101418">Adam Raga</text>
+  <text x="32" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" letter-spacing="0.4" fill="#565E6B">Full-Stack Developer  /  CS Student</text>
+
+  <!-- Tagline and domain anchor -->
+  <text x="32" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#565E6B">Building web that <tspan fill="#101418" font-weight="600">feels as good as it works</tspan><tspan fill="#0E7490" font-weight="700">.</tspan></text>
+  <text x="724" y="159" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#565E6B">adamxraga.cv</text>
+</svg>
