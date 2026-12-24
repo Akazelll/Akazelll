@@ -31,12 +31,11 @@
 
 ## About
 
-Computer Science student and full-stack developer who thinks in systems and builds with purpose. I care about clean architecture, performance, and UI that actually feels good to use, not just works.
+I'm **Adam Raga** (**Akazelll**), a Computer Science student at **Universitas Dian Nuswantoro (UDINUS)** and **Full Stack Developer** based in **Semarang, Indonesia**, currently serving as Head Division Developer at **Bengkel Koding**. Full portfolio, projects, and contact details live at **[Adam Raga Portfolio (adamxraga.cv)](https://adamxraga.cv)**.
 
-- Currently building **full-stack web apps & ML-integrated systems**
-- Deepening expertise in **system design, backend performance, and deployment**
-- Open to **collaboration, learning, and new opportunities**
-- Goal: ship impactful products and grow as a professional engineer
+- Currently building full-stack web apps with **Next.js, TypeScript, Laravel, and MySQL**
+- Leading technical workflows and alumni platform architecture at **Bengkel Koding (UDINUS)**
+- Open to collaboration, software engineering roles, and product work via [adamxraga.cv](https://adamxraga.cv) and [LinkedIn](https://linkedin.com/in/adamxraga)
 
 ---
 
@@ -56,7 +55,7 @@ Computer Science student and full-stack developer who thinks in systems and buil
 <tr>
 <td colspan="2" valign="top">
 
-**[AgriSmart](https://github.com/Akazelll/AgriSmart)** · Flagship
+**[AgriSmart](https://github.com/Akazelll/AgriSmart)** · Flagship · [Case study](https://adamxraga.cv/projects/agri-smart)
 
 Rice-leaf disease classifier built with EfficientNet and a Flask API, paired with real-time weather, farm financial tracking, and an analytics dashboard.
 
@@ -67,7 +66,7 @@ Rice-leaf disease classifier built with EfficientNet and a Flask API, paired wit
 <tr>
 <td width="50%" valign="top">
 
-**[DigiPustaka](https://github.com/Akazelll/DigitalLibrary)**
+**[DigiPustaka](https://github.com/Akazelll/DigitalLibrary)** · [Case study](https://adamxraga.cv/projects/digipustaka)
 
 Digital library management web application for catalog browsing, borrowing workflows, and member administration.
 
@@ -76,7 +75,7 @@ Digital library management web application for catalog browsing, borrowing workf
 </td>
 <td width="50%" valign="top">
 
-**[Kostify](https://github.com/Akazelll/Kostify)**
+**[Kostify](https://github.com/Akazelll/Kostify)** · [Case study](https://adamxraga.cv/projects/kostify)
 
 Boarding house ('kos') management dashboard covering room occupancy, tenant records, and monthly billing.
 
@@ -86,7 +85,7 @@ Boarding house ('kos') management dashboard covering room occupancy, tenant reco
 </tr>
 </table>
 
-Explore all 6 case studies on [adamxraga.cv/projects](https://adamxraga.cv/projects).
+Explore all 6 case studies on [Adam Raga's Portfolio](https://adamxraga.cv/projects), including [SIMKATMAWA](https://adamxraga.cv/projects/simkatmawa) and [SkinCek](https://adamxraga.cv/projects/skincek), or view [verified certificates](https://adamxraga.cv/certificate).
 
 ---
 
