@@ -1,5 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="52" viewBox="0 0 760 52" role="img" aria-label="Raga. | adamxraga.cv">
   <rect x="0.5" y="0.5" width="759" height="51" rx="12" fill="#F2F2F0" stroke="#D6D6D1" stroke-width="1"/>
   <text x="32" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="2" fill="#565E6B">BUILD · SHIP · ITERATE</text>
-  <text x="728" y="30" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#101418">Raga<tspan fill="#0E7490">.</tspan><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="400" fill="#565E6B">  ·  adamxraga.cv</tspan></text>
+  <g transform="translate(556, 17.5) scale(0.25)">
+    <path d="M32 5.58 L41.61 23.72 L32.53 26.76 L32 25.23 L31.33 27.16 L18.24 31.55 Z" fill="#0E7490"/>
+    <path d="M16.85 34.17 L30.5 29.59 L27.81 37.38 L12.41 42.54 Z M33.19 28.69 L42.58 25.55 L45.68 31.4 L35.32 34.87 Z M11.05 45.11 L29.82 38.83 L36.68 38.83 L35.97 36.76 L46.63 33.19 L49.73 39.05 L6.61 53.49 Z M5.23 56.11 L23.85 49.87 L19.86 58.42 L4 58.42 Z M29.82 47.87 L50.7 40.87 L60 58.42 L44.14 58.42 L39.22 47.87 Z" fill="#101418"/>
+  </g>
+  <text x="578" y="30" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#101418">Raga<tspan fill="#0E7490">.</tspan><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="400" fill="#565E6B">  ·  adamxraga.cv</tspan></text>
 </svg>
